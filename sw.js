@@ -1,4 +1,4 @@
-const BUILD = "a630b8a9d928";
+const BUILD = "0b9d94bb19a1";
 
 // Offline copy of the library. Every page and picture is cached on its own, keyed by a content hash listed in sw-manifest.json, so an update
 // downloads only what changed. The trimmed bird-call clips are part of the library; the full recordings are on Wikimedia Commons and are not cached.
