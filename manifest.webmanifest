@@ -1,6 +1,6 @@
 {
-  "name": "Vermont Woodlands",
-  "short_name": "Woodlands",
+  "name": "Vermont Landowner\u2019s Guide",
+  "short_name": "Land Guide",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
