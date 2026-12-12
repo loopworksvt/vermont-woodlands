@@ -1,4 +1,4 @@
-const BUILD = "d57398f8aa93";
+const BUILD = "5f2dbbe89ee4";
 
 // Offline copy of the library. Every page and picture is cached on its own, keyed by a content hash listed in sw-manifest.json, so an update
 // downloads only what changed. Other websites (All About Birds, the sources) are never cached.
