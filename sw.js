@@ -1,7 +1,7 @@
-const BUILD = "0d193d164393";
+const BUILD = "aa0ed0fc0352";
 
 // Offline copy of the library. Every page and picture is cached on its own, keyed by a content hash listed in sw-manifest.json, so an update
-// downloads only what changed. Other websites (All About Birds, the sources) are never cached.
+// downloads only what changed. Other websites (the sources) are never cached.
 const FILES = 'vt-ref-files', META = 'vt-ref-meta';
 const SCOPE = self.registration.scope;
 const abs = u => new URL(u, SCOPE).href;
