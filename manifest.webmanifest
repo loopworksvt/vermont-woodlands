@@ -1,6 +1,6 @@
 {
-  "name": "Vermont Landowner\u2019s Guide",
-  "short_name": "Land Guide",
+  "name": "Vermont Land Handbook",
+  "short_name": "Land Handbook",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
