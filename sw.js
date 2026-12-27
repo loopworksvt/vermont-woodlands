@@ -1,4 +1,4 @@
-const BUILD = "bcafcc354c74";
+const BUILD = "f6adf1b5a291";
 
 // Offline copy of the library. Every page and picture is cached on its own, keyed by a content hash listed in sw-manifest.json, so an update
 // downloads only what changed. Other websites (the sources) are never cached.
