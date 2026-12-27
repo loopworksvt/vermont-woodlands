@@ -85,6 +85,20 @@ figcaption { font-size:.8rem; color:var(--muted); padding:8px 12px; line-height:
 .tablewrap { overflow-x:auto; margin:8px 0; }
 table { border-collapse:collapse; width:100%; font-size:.92rem; }
 .tablewrap { -webkit-overflow-scrolling:touch; }
+/* the first column is never over half the page, so part of the next one shows and the table is seen to scroll (2026-12-27) */
+.tablewrap.rows, .tablewrap.cols { container-type:inline-size; }
+.tablewrap.rows th:first-child, .tablewrap.rows td:first-child, .tablewrap.cols th:first-child, .tablewrap.cols td:first-child { max-width:48cqi; overflow-wrap:break-word; }
+/* on a phone a table of words reads down: each row is a block, its first cell the heading and the rest set in under it */
+@media (max-width:560px) {
+.tablewrap.rows thead { display:none; }
+.tablewrap.rows table, .tablewrap.rows tbody, .tablewrap.rows tr, .tablewrap.rows td { display:block; }
+.tablewrap.rows tr { padding:10px 0; border-bottom:1px solid var(--line); }
+.tablewrap.rows td, .tablewrap.rows td:first-child { border:0; padding:0; max-width:none; overflow-wrap:break-word; }
+.tablewrap.rows td:first-child { font-weight:600; }
+.tablewrap.rows td:not(:first-child) { margin-top:4px; padding-left:16px; }
+.tablewrap.rows td:empty { display:none; }
+.tablewrap.rows:not(.two) td:not(:first-child)::before { content:attr(data-label); display:block; color:var(--muted); font-size:.85rem; }
+}
 th, td { text-align:left; vertical-align:top; padding:7px 10px; border-bottom:1px solid var(--line); }
 th { color:var(--muted); font-weight:600; white-space:nowrap; }
 .mine { border-color:var(--accent); }
@@ -98,6 +112,14 @@ ul.idx li a .lt { flex:1; min-width:0; }
 ul.idx li a .wh { flex:none; color:var(--muted); font-size:.8rem; font-weight:400; }
 ul.idx li a:hover .lt { text-decoration:underline; }
 ul.idx .cv { width:18px; height:18px; flex:none; fill:none; stroke:var(--muted); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; opacity:.7; }
+/* rows under a heading are set in from it: they belong to it (2026-12-27) */
+h2 + ul.idx, h2 + .ls { margin-left:16px; }
+/* an open panel: one soft tint behind its heading and all it owns, contents set in; closed ones stay plain. In the full grants list a category only steps its programs in, so no tint sits in a tint (2026-12-27) */
+.sea>details[open], .p2[open], .pr[open], details.more[open] { background:color-mix(in srgb,var(--accent) 9%,var(--bg)); border-radius:12px; margin-left:-8px; margin-right:-8px; margin-bottom:8px; padding:0 8px; border-color:transparent; }     /* nothing above: the heading must not move when it opens */
+.sea>details[open]>summary:hover, .p2[open]>summary:hover, .pr[open]>summary:hover, details.more[open]>summary:hover { background:none; }
+.sea .dt, .p2>.bd, .pr>.bd { padding-left:20px; }
+.cat>:not(summary) { margin-left:16px; }
+details.more[open]>.tablewrap { margin-left:12px; }
 code { background:var(--surface); border:1px solid var(--line); border-radius:4px; padding:0 4px; }
 @media (max-width:560px) { dl { grid-template-columns:1fr; } dt { margin-top:6px; } }
 </style><style>.find{margin:0;color:var(--muted)}.find a{display:inline-flex;align-items:center;min-height:44px}.find+p{margin-top:2px}.rw{display:flex;align-items:center;gap:12px;min-height:44px;padding:9px 4px;border-bottom:1px solid var(--line);color:var(--text);text-decoration:none}.rw span{flex:1;min-width:0}

@@ -3,7 +3,7 @@
 A reference library of Vermont plants, animals, forest practices, Current Use rules, deadlines and sources, as web pages that work on a phone.
 Open `index.html` (or the site address), then use your browser's Add to Home Screen; every page and picture is saved on the device after the first visit (each file separately, so an update downloads only what changed), and a line at the foot of each page says how many are saved.
 
-- Built 2026-12-27: 281 pages, 349 pictures, 82 MB.
+- Built 2026-12-27: 281 pages, 349 pictures, 83 MB.
 - General information from public sources, not professional advice. See "Please note" in `about.html`.
 - Photographs are public domain or openly licensed; each has a link to its credit under Photo credits in `about.html`.
 - Generated from a private records vault by `export_library.py`; it contains no personal records. Do not edit these files by hand: rebuild and replace them.
